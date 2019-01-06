@@ -96,3 +96,6 @@ container
     <foo />Here's a text node!<bar />
 </container>
 ```
+
+# Further Reading
+This covers all the most basic elements of syntax in X-Babyscript, however, there's still more to see. The language offers a number of shortcuts to make life easier, which you can find on other pages in the sidebar.
