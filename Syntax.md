@@ -78,3 +78,21 @@ container
     which spans multiple lines! -->
 </container>
 ```
+
+## Text nodes
+In X-Babyscript, whitespace is ignored, and obviously arbitrary text is not allowed in the same way it is in XML. However, you can insert text nodes by writing a double-quote string followed by a semicolon.
+
+_Example_
+```
+container
+{
+    foo;
+    "Here's a text node!";
+    bar;
+}
+```
+```xml
+<container>
+    <foo />Here's a text node!<bar />
+</container>
+```
